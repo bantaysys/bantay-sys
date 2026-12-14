@@ -2075,7 +2075,7 @@ const PlaceOfCommission = ({ data }) => {
       <div className="cd-chart-card-header">
         <h3>Place of Commission</h3>
         <span className="cd-chart-subtitle">
-          Click count to sort · Hover row for breakdown
+          Click count to sort
         </span>
       </div>
 
@@ -2240,8 +2240,7 @@ const BarangayTable = ({ data }) => {
       <div className="cd-chart-card-header">
         <h3>Barangay Incidents</h3>
         <span className="cd-chart-subtitle">
-          {data.length} barangay{data.length !== 1 ? "s" : ""} with incidents ·
-          Hover row for breakdown
+          {data.length} barangay{data.length !== 1 ? "s" : ""} with incidents
         </span>
       </div>
 
